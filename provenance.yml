@@ -164,6 +164,9 @@ artifacts:
   heartbeat/2026-11-13.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-11-20.yml:
+    method: unknown
+    evidence: no authorship recorded
   hosts/umami-hosts.yml:
     method: derived
     evidence: declared in the artifact
@@ -305,7 +308,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-06T143934.yml:
+  kin/checks-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -372,6 +375,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/umami-lifecycle.yml:
@@ -454,28 +460,85 @@ artifacts:
   openapi/umami-websites-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/umami-account-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/umami-administration-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/umami-api-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   overlays/umami-authentication-api-overlay.yaml:
     method: generated
     evidence: declared in the artifact
+  overlays/umami-authentication-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/umami-boards-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/umami-collection-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/umami-dashboard-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/umami-events-api-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/umami-events-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/umami-links-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/umami-pixels-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/umami-realtime-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/umami-scripts-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   overlays/umami-sessions-api-overlay.yaml:
     method: generated
     evidence: declared in the artifact
+  overlays/umami-sessions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/umami-shares-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/umami-system-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/umami-teams-api-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/umami-teams-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/umami-two-factor-authentication-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   overlays/umami-users-api-overlay.yaml:
     method: generated
     evidence: declared in the artifact
+  overlays/umami-users-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/umami-website-statistics-api-overlay.yaml:
     method: generated
     evidence: declared in the artifact
+  overlays/umami-website-statistics-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/umami-websites-api-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/umami-websites-api-phrasing-overlay.yaml:
     method: generated
     evidence: declared in the artifact
   packages/umami-packages.yml:
@@ -545,9 +608,6 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   skills/umami-website-traffic-report.md:
-    method: generated
-    evidence: declared in the artifact
-  sla/umami-sla.yml:
     method: generated
     evidence: declared in the artifact
   terms/umami-terms-of-service.yml:
